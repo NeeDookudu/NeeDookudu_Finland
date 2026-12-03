@@ -86,7 +86,7 @@
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4063/wild-horse-nine_poster.jpg?width=1000&quality=85",
-    "status": "ok",
+    "status": "missing",
     "lastUpdated": "2026-12-02T17:12:08.900705"
   },
   {
@@ -101,7 +101,7 @@
     "gross": 0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4000/sense-and-sensibility_poster.jpg?width=1000&quality=85",
-    "status": "ok",
+    "status": "missing",
     "lastUpdated": "2026-12-02T17:12:09.059273"
   },
   {
@@ -116,7 +116,7 @@
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4299/hako-no-naka-no-hitsuji_poster.jpg?width=1000&quality=85",
-    "status": "ok",
+    "status": "missing",
     "lastUpdated": "2026-12-02T17:12:09.223251"
   },
   {
@@ -131,7 +131,7 @@
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4088/you-can-see-everything_poster.jpg?width=1000&quality=85",
-    "status": "ok",
+    "status": "missing",
     "lastUpdated": "2026-12-02T17:12:09.381354"
   },
   {
@@ -141,13 +141,13 @@
     "time": "15:00",
     "price": 12.5,
     "sold": 0,
-    "free": 182,
-    "total": 182,
+    "free": 178,
+    "total": 178,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4312/minotaur_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:09.545487"
+    "lastUpdated": "2026-12-03T18:59:00.186490"
   },
   {
     "id": "b35f64cd-2053-4ed1-8acf-6374d19ba3aa",
@@ -155,14 +155,14 @@
     "date": "2026-12-05",
     "time": "13:00",
     "price": 15,
-    "sold": 28,
-    "free": 163,
+    "sold": 40,
+    "free": 151,
     "total": 191,
-    "gross": 420,
-    "occupancy": 14.66,
+    "gross": 600,
+    "occupancy": 20.94,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4019/nina-roza_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:10.031370"
+    "lastUpdated": "2026-12-03T18:59:00.778716"
   },
   {
     "id": "2c655faf-4530-41af-a553-552fe9a9490e",
@@ -177,7 +177,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4092/dune-part-three_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:12.160580"
+    "lastUpdated": "2026-12-03T18:59:03.237221"
   },
   {
     "id": "c0b33021-efb5-4d1e-88d4-ba604dc57077",
@@ -185,14 +185,14 @@
     "date": "2026-12-18",
     "time": "17:30",
     "price": 16.5,
-    "sold": 43,
-    "free": 148,
+    "sold": 45,
+    "free": 146,
     "total": 191,
-    "gross": 709.5,
-    "occupancy": 22.51,
+    "gross": 742.5,
+    "occupancy": 23.56,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4316/Cdmc3MuYffsnBLLL94FTlzD1HjRxhM-metaV2hhdHNBcHAgSW1hZ2UgMjAyNi0xMS0yMyBhdCAxOC4wMy41MC5qcGVn-.jpeg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:12.333245"
+    "lastUpdated": "2026-12-03T18:59:03.437333"
   },
   {
     "id": "a776797c-0425-4411-9a74-0b6ba8ba4c86",
@@ -207,7 +207,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4254/paper-tiger_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:09.701403"
+    "lastUpdated": "2026-12-03T18:59:00.392477"
   },
   {
     "id": "3d51958a-cb54-4df4-9799-c6d37fbb0dc1",
@@ -222,7 +222,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4286/hexed_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:09.863007"
+    "lastUpdated": "2026-12-03T18:59:00.581719"
   },
   {
     "id": "5a761a73-783e-428c-9c7a-5e96ecade03b",
@@ -231,13 +231,13 @@
     "time": "15:00",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 187,
+    "total": 187,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4088/you-can-see-everything_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:10.202318"
+    "lastUpdated": "2026-12-03T18:59:00.969910"
   },
   {
     "id": "133bdc7a-1ae7-4fa2-b88a-77495896bf58",
@@ -252,7 +252,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4063/wild-horse-nine_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:10.361281"
+    "lastUpdated": "2026-12-03T18:59:01.157873"
   },
   {
     "id": "a9c1a0e6-b044-4136-9172-e44b01080325",
@@ -267,7 +267,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4157/julenissens-verksted_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:10.522666"
+    "lastUpdated": "2026-12-03T18:59:01.353028"
   },
   {
     "id": "9ec2bf31-fc01-4ff1-b815-bfa9488b3cee",
@@ -276,13 +276,13 @@
     "time": "12:15",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 184,
+    "total": 184,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/3934/lapin-sota_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:10.688111"
+    "lastUpdated": "2026-12-03T18:59:01.549619"
   },
   {
     "id": "bfde4b36-2ff9-4acc-965a-e14f2bedb230",
@@ -297,7 +297,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/3807/kerro-kaikille_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:10.847055"
+    "lastUpdated": "2026-12-03T18:59:01.740416"
   },
   {
     "id": "30ce8c60-fa57-45fc-adf8-cc2549b4eb27",
@@ -312,7 +312,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4235/la-bola-negra_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:11.002881"
+    "lastUpdated": "2026-12-03T18:59:01.925710"
   },
   {
     "id": "61c821c9-9d39-400a-9c56-32f57a72d235",
@@ -321,13 +321,13 @@
     "time": "17:45",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 186,
+    "total": 186,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4248/punaista-lunta_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:11.168418"
+    "lastUpdated": "2026-12-03T18:59:02.113405"
   },
   {
     "id": "2e3838a4-0a0e-4f9a-bdcb-dccb610c5109",
@@ -342,7 +342,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4299/hako-no-naka-no-hitsuji_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:11.327811"
+    "lastUpdated": "2026-12-03T18:59:02.295497"
   },
   {
     "id": "3fe70120-98b1-41e9-ac75-a01d6b7d431e",
@@ -357,7 +357,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4254/paper-tiger_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:11.498773"
+    "lastUpdated": "2026-12-03T18:59:02.479780"
   },
   {
     "id": "c4f38037-0980-447a-a90c-34c097c81fc5",
@@ -372,7 +372,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4312/minotaur_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:11.658626"
+    "lastUpdated": "2026-12-03T18:59:02.665997"
   },
   {
     "id": "e0aec00f-d89c-4ba2-8ca3-ef68aa9a0d40",
@@ -387,7 +387,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/3934/lapin-sota_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:11.827357"
+    "lastUpdated": "2026-12-03T18:59:02.855477"
   },
   {
     "id": "78b79fa0-da49-463c-b6bc-706fa2b77bb7",
@@ -402,6 +402,6 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4088/you-can-see-everything_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-02T17:12:11.997233"
+    "lastUpdated": "2026-12-03T18:59:03.045666"
   }
 ]
