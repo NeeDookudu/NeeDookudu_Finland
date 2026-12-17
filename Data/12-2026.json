@@ -185,14 +185,14 @@
     "date": "2026-12-18",
     "time": "17:30",
     "price": 16.5,
-    "sold": 159,
-    "free": 32,
+    "sold": 160,
+    "free": 31,
     "total": 191,
-    "gross": 2623.5,
-    "occupancy": 83.25,
+    "gross": 2640.0,
+    "occupancy": 83.77,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4316/Cdmc3MuYffsnBLLL94FTlzD1HjRxhM-metaV2hhdHNBcHAgSW1hZ2UgMjAyNi0xMS0yMyBhdCAxOC4wMy41MC5qcGVn-.jpeg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:29.799164"
+    "lastUpdated": "2026-12-17T18:47:33.377449"
   },
   {
     "id": "a776797c-0425-4411-9a74-0b6ba8ba4c86",
@@ -581,7 +581,7 @@
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4335/kota_poster.jpg?width=1000&quality=85",
-    "status": "ok",
+    "status": "missing",
     "lastUpdated": "2026-12-17T13:36:29.033519"
   },
   {
@@ -596,7 +596,7 @@
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4369/avengers-doomsday_poster.jpg?width=1000&quality=85",
-    "status": "ok",
+    "status": "missing",
     "lastUpdated": "2026-12-17T13:36:29.276751"
   },
   {
@@ -612,7 +612,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4434/1C88kR4MT71sBHymYb1fqOV6MTX3xP-metaRXJpa29pc25fTWFhbiBsYXVsdTMucG5n-.png?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:29.516880"
+    "lastUpdated": "2026-12-17T18:47:33.186464"
   },
   {
     "id": "44ddf99c-80a7-4dca-a253-936e98093e8d",
@@ -627,7 +627,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4329/the-cat-in-the-hat_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:30.034343"
+    "lastUpdated": "2026-12-17T18:47:33.530944"
   },
   {
     "id": "e67cfe79-5d78-4adf-853f-15f1e3166664",
@@ -642,7 +642,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4422/fatherland_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:30.275693"
+    "lastUpdated": "2026-12-17T18:47:33.691463"
   },
   {
     "id": "98168dde-315f-411d-9a3a-198cfeb443b7",
@@ -657,7 +657,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4369/avengers-doomsday_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:30.519302"
+    "lastUpdated": "2026-12-17T18:47:33.847287"
   },
   {
     "id": "62dfee4f-19d2-42f8-bb60-0e282f1b07f0",
@@ -666,13 +666,13 @@
     "time": "18:15",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 187,
+    "total": 187,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4092/dune-part-three_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:30.757856"
+    "lastUpdated": "2026-12-17T18:47:34.000727"
   },
   {
     "id": "1e9ef24f-392e-4b0b-a4ed-ce076d6172c3",
@@ -687,7 +687,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4157/julenissens-verksted_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:31.003305"
+    "lastUpdated": "2026-12-17T18:47:34.179163"
   },
   {
     "id": "f9739b23-94fb-44b2-b0c1-1d4334b13a75",
@@ -702,7 +702,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4427/arne-goes-to-space_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:31.245654"
+    "lastUpdated": "2026-12-17T18:47:34.348493"
   },
   {
     "id": "c9e6ba40-15da-4119-b99e-e4ff047986af",
@@ -711,13 +711,13 @@
     "time": "15:30",
     "price": 12.5,
     "sold": 0,
-    "free": 186,
-    "total": 186,
+    "free": 184,
+    "total": 184,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4312/minotaur_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:31.483719"
+    "lastUpdated": "2026-12-17T18:47:34.501750"
   },
   {
     "id": "92626dc8-a616-4dfe-8d3b-b63f83de57ae",
@@ -732,7 +732,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4335/kota_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:31.719531"
+    "lastUpdated": "2026-12-17T18:47:34.657589"
   },
   {
     "id": "a9111c66-3045-464f-9a94-4501bcd5f192",
@@ -747,7 +747,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/3934/lapin-sota_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:31.960147"
+    "lastUpdated": "2026-12-17T18:47:34.817035"
   },
   {
     "id": "68b589fa-12ca-43ea-8e4c-6f2d906e86a5",
@@ -762,7 +762,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4088/you-can-see-everything_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:32.202320"
+    "lastUpdated": "2026-12-17T18:47:34.974462"
   },
   {
     "id": "f8a13635-f654-4574-b931-b6567cab7d41",
@@ -771,13 +771,13 @@
     "time": "12:45",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 187,
+    "total": 187,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4312/minotaur_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:32.441819"
+    "lastUpdated": "2026-12-17T18:47:35.130095"
   },
   {
     "id": "c2769b80-5e5c-4f5a-acf0-47224c574343",
@@ -792,7 +792,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4422/fatherland_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:32.677267"
+    "lastUpdated": "2026-12-17T18:47:35.285730"
   },
   {
     "id": "f90d80f6-7208-4ad1-8142-d4c64a09ebb1",
@@ -807,7 +807,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4092/dune-part-three_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:32.920959"
+    "lastUpdated": "2026-12-17T18:47:35.449509"
   },
   {
     "id": "4bb20616-b9a6-48b2-97ff-780bafea75fd",
@@ -822,7 +822,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4000/sense-and-sensibility_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:33.165787"
+    "lastUpdated": "2026-12-17T18:47:35.614685"
   },
   {
     "id": "a0b56d60-8b75-44d2-8473-de48d45d1617",
@@ -837,7 +837,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4427/arne-goes-to-space_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:33.403673"
+    "lastUpdated": "2026-12-17T18:47:35.768840"
   },
   {
     "id": "294e7e38-2fb9-4686-b9cd-d8037f7e2e0c",
@@ -852,7 +852,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4369/avengers-doomsday_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:33.641848"
+    "lastUpdated": "2026-12-17T18:47:35.926237"
   },
   {
     "id": "10bbfbf0-e45c-48a6-8ff8-15f2a5761b9b",
@@ -867,6 +867,6 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4438/athimanoharam_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-17T13:36:33.877529"
+    "lastUpdated": "2026-12-17T18:47:36.086415"
   }
 ]
