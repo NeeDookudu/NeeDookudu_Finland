@@ -882,7 +882,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4401/kylla-isa-osaa-espanjassa_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:43.004936"
+    "lastUpdated": "2026-12-31T00:15:22.419672"
   },
   {
     "id": "322c792b-821f-4437-8fcb-e63bd371092a",
@@ -891,13 +891,13 @@
     "time": "12:00",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 187,
+    "total": 187,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/3934/lapin-sota_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:43.510528"
+    "lastUpdated": "2026-12-31T00:15:22.957471"
   },
   {
     "id": "893d8753-1527-4f4f-8bdc-bada9d0ba13b",
@@ -1181,7 +1181,7 @@
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4401/kylla-isa-osaa-espanjassa_poster.jpg?width=1000&quality=85",
-    "status": "ok",
+    "status": "missing",
     "lastUpdated": "2026-12-30T18:37:39.332395"
   },
   {
@@ -1197,7 +1197,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4427/arne-goes-to-space_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:39.497340"
+    "lastUpdated": "2026-12-31T00:15:18.571728"
   },
   {
     "id": "bc59318f-9b36-46dd-a66b-4e1ba55c6e42",
@@ -1212,7 +1212,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4401/kylla-isa-osaa-espanjassa_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:39.666019"
+    "lastUpdated": "2026-12-31T00:15:18.755600"
   },
   {
     "id": "bdf6003c-a367-4e8a-84ee-bd0abf032f23",
@@ -1227,7 +1227,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4491/i-play-rocky_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:39.842552"
+    "lastUpdated": "2026-12-31T00:15:18.934898"
   },
   {
     "id": "3d6b3f6d-015d-4d59-98fb-2693d717f949",
@@ -1242,7 +1242,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4092/dune-part-three_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:40.005995"
+    "lastUpdated": "2026-12-31T00:15:19.111215"
   },
   {
     "id": "06e92793-ef33-451d-898f-a1ee75e020b4",
@@ -1257,7 +1257,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4458/asterix-le-royaume-de-nubie_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:40.168206"
+    "lastUpdated": "2026-12-31T00:15:19.290967"
   },
   {
     "id": "68d3c4a9-65d7-4d1d-8377-c67acdcdd454",
@@ -1272,7 +1272,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4487/jumanji-open-world_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:40.330816"
+    "lastUpdated": "2026-12-31T00:15:19.471768"
   },
   {
     "id": "0477fd7d-9bea-4183-836f-6ab9ab5d4390",
@@ -1287,7 +1287,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4481/a-talent-for-murder_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:40.504969"
+    "lastUpdated": "2026-12-31T00:15:19.654224"
   },
   {
     "id": "e3f11e89-ab10-40ca-986d-9cb4d83a8aa7",
@@ -1302,7 +1302,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4491/i-play-rocky_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:40.664072"
+    "lastUpdated": "2026-12-31T00:15:19.841896"
   },
   {
     "id": "16233ccb-cc9a-4aa7-9cc7-cbeb5f4dba3a",
@@ -1317,7 +1317,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4498/angry-birds-movie-3_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:40.825454"
+    "lastUpdated": "2026-12-31T00:15:20.023408"
   },
   {
     "id": "bd7ef042-763e-4cd4-8ae2-20513ce9dd4b",
@@ -1326,13 +1326,13 @@
     "time": "13:45",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 187,
+    "total": 187,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4401/kylla-isa-osaa-espanjassa_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:40.987618"
+    "lastUpdated": "2026-12-31T00:15:20.204924"
   },
   {
     "id": "cb2c1bf0-d8d5-465f-9fb2-5f547f53a1b3",
@@ -1347,7 +1347,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4422/fatherland_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:41.152510"
+    "lastUpdated": "2026-12-31T00:15:20.379835"
   },
   {
     "id": "9f590393-739a-4773-906d-af112488ba02",
@@ -1362,7 +1362,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4088/you-can-see-everything_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:41.511072"
+    "lastUpdated": "2026-12-31T00:15:20.767464"
   },
   {
     "id": "44f259c3-10d1-472e-b2e7-d3e385fe5430",
@@ -1377,7 +1377,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4422/fatherland_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:41.672873"
+    "lastUpdated": "2026-12-31T00:15:20.957116"
   },
   {
     "id": "b01625de-3615-4bb9-b65a-27526aceb17a",
@@ -1392,7 +1392,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4235/la-bola-negra_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:41.836028"
+    "lastUpdated": "2026-12-31T00:15:21.136862"
   },
   {
     "id": "df919722-fc22-4248-9a14-4f3391d16a04",
@@ -1407,7 +1407,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4498/angry-birds-movie-3_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:42.003550"
+    "lastUpdated": "2026-12-31T00:15:21.317026"
   },
   {
     "id": "11cb3ea3-bc53-4a69-8f48-38fef374d7a0",
@@ -1422,7 +1422,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4000/sense-and-sensibility_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:42.167184"
+    "lastUpdated": "2026-12-31T00:15:21.515749"
   },
   {
     "id": "77610bc3-a04e-4c61-8ce9-7572da8f4137",
@@ -1431,13 +1431,13 @@
     "time": "16:30",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 187,
+    "total": 187,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4312/minotaur_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:42.331956"
+    "lastUpdated": "2026-12-31T00:15:21.692078"
   },
   {
     "id": "a805bb9a-0324-410c-9980-c73a4728ec1b",
@@ -1452,7 +1452,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/3934/lapin-sota_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:42.498458"
+    "lastUpdated": "2026-12-31T00:15:21.877373"
   },
   {
     "id": "b76bd4df-1957-4bb4-acf3-500d761f891c",
@@ -1467,7 +1467,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4422/fatherland_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:42.673575"
+    "lastUpdated": "2026-12-31T00:15:22.051967"
   },
   {
     "id": "d59e2d3f-5cb6-4db9-af78-d8d33ffe3223",
@@ -1476,13 +1476,13 @@
     "time": "16:30",
     "price": 12.5,
     "sold": 0,
-    "free": 188,
-    "total": 188,
+    "free": 187,
+    "total": 187,
     "gross": 0.0,
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4491/i-play-rocky_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:42.838470"
+    "lastUpdated": "2026-12-31T00:15:22.231478"
   },
   {
     "id": "f642af22-9276-4f06-9b94-2992d1d545e3",
@@ -1520,14 +1520,14 @@
     "date": "2027-01-03",
     "time": "16:45",
     "price": 15,
-    "sold": 149,
-    "free": 42,
+    "sold": 159,
+    "free": 32,
     "total": 191,
-    "gross": 2235,
-    "occupancy": 78.01,
+    "gross": 2385,
+    "occupancy": 83.25,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4568/irandu-vaanam_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:41.346185"
+    "lastUpdated": "2026-12-31T00:15:20.582756"
   },
   {
     "id": "f642af22-9276-4f06-9b94-2992d1d545e3",
@@ -1542,7 +1542,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4312/minotaur_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:43.183000"
+    "lastUpdated": "2026-12-31T00:15:22.598903"
   },
   {
     "id": "7ec410e2-6622-4c2b-9ed6-8dfeaee854d1",
@@ -1557,7 +1557,7 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4092/dune-part-three_poster.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:43.345877"
+    "lastUpdated": "2026-12-31T00:15:22.780795"
   },
   {
     "id": "f112149c-b653-47f0-ab4c-fe9061752c24",
@@ -1572,7 +1572,7 @@
     "occupancy": 4.71,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4572/lrgZLG9DcFjrE9IS3CWo5O08CCnrmN-metaRXR0ZXBhbmVrX0VTVF8xMzUweDIwMDBweF9rcC5qcGc=-.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:43.671699"
+    "lastUpdated": "2026-12-31T00:15:23.154777"
   },
   {
     "id": "3709239c-cf33-4b93-af0e-f541cdd3775e",
@@ -1587,6 +1587,6 @@
     "occupancy": 0.0,
     "poster": "https://media.kinola.ee/storage/myyri.kinola.ee/4572/lrgZLG9DcFjrE9IS3CWo5O08CCnrmN-metaRXR0ZXBhbmVrX0VTVF8xMzUweDIwMDBweF9rcC5qcGc=-.jpg?width=1000&quality=85",
     "status": "ok",
-    "lastUpdated": "2026-12-30T18:37:43.834853"
+    "lastUpdated": "2026-12-31T00:15:23.338922"
   }
 ]
